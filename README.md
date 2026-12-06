@@ -1,5 +1,7 @@
 # Communication and Information Selection in Networks of Decision Agents
 
+The original software in this repository is available under the [MIT License](LICENSE). External datasets, pretrained weights and dependencies retain their respective licenses. The software license covers the original code and its documentation. Research data and the manuscript are separate materials.
+
 ## Reproduce the results
 
 Use Python 3.11–3.13 on a CPU. In an activated virtual environment, run these commands from the extracted archive or repository root. Once NumPy is installed the analyses run offline.
@@ -19,10 +21,14 @@ On the same 512 semantic test worlds, the adapted nonlinear readout correctly re
 | --- | --- |
 | `python generate_exact_worlds.py` | Generates the 384 stratified exact worlds and checks all 43,008 edge states. |
 | `python selection_replay.py` | Replays both selection rules across all three pairings and checks every exact case at 856 bytes. |
+| `python pairing_strata.py` | Prints horizontal-only, diagonal-only, both-resolved and both-unresolved counts by edge probability and reference connectivity. |
+| `python routing_controls.py` | Replays the exploratory direct star with 80 ranked unique facts, interleaved columns, unique-fact counts and byte totals on all 384 exact worlds. |
 | `python replay.py` | Verifies checksums, recomputes the 144 fixed-readout conditions, and checks paired seed and game point estimates. |
+| `python semantic_intervals.py` | Checks the paired contingency tables and confidence intervals of both fixed-checkpoint semantic comparisons. |
 | `python sensitivity_replay.py` | Recomputes all 228 exact, drawing and photograph contrasts and their 20,000-resample paired intervals. |
 | `python family_replay.py` | Replays the six graph shapes, two priorities and all 24 assignments on the archived exact, semantic and visual panels. |
 | `python seed_scale/replay_seed_scale.py` | Recomputes ten paired training results and both uncertainty estimates. Recreates 24 large grids and routes archived reports through four graph families. |
+| `python semantic_support/verify.py` | Recomputes fixed-checkpoint and repeated-seed differences in correct decisions whose retained evidence supports the answer. |
 
 ## Data and conventions
 
@@ -32,4 +38,4 @@ Each row of replay_inputs/exact_edges.csv or replay_inputs/semantic_edges.csv re
 
 The six-shape study uses 384 exact, 64 semantic, 96 drawing and 64 photograph worlds, with 40 facts per intermediate packet. In the outcomes table, a Worker mask of 1 means the first intermediate, 2 the second and 3 both. Equivalent assignments retain their multiplicity. The family contrast file gives the original stratified-bootstrap intervals. The family replay verifies the outcome totals.
 
-Learned-observation experiments start from recorded per-edge predictions. The archive supplies world generation, downstream routing, scoring and the uncertainty calculations listed above. Upstream model retraining, original image classification and fitting the board-game policy are separate experiments. The semantic observations derive from [MultiNLI](https://aclanthology.org/N18-1101/).
+The single-command replay starts the learned-observation experiments from recorded predictions. For model regeneration, [the optional upstream instructions](upstream/README.md) cover reconstructing the original 66,560 prompts, encoding with a locally available pinned Qwen3-8B snapshot and refitting the semantic heads. This path requires its own dependencies and model weights. Original image classification and fitting the board-game policy are separate experiments. The semantic observations derive from [MultiNLI](https://aclanthology.org/N18-1101/).

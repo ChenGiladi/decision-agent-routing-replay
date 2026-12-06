@@ -1,0 +1,20 @@
+{
+  "ordered_prompt_sha256": {
+    "train": "93aab896d8bf340ba627a2149138cc9a46f87f19fc10baa81d9fd227daf2ee8f",
+    "development": "a6db9e82e8972b0375bdbbded48d03c1f3811817fceabe42c1ad14868173a619",
+    "qualification": "71bce0cd89881e33f3ad9896e9805ea9c6a2b68356491ea7d7db95cd55911ed6",
+    "assessment": "ddbcb2c3e7d06e332f1dfeac900ccf482bf5c54c9c8f93b60b4ca796cea189e8"
+  },
+  "source_script_sha256": {
+    "train_seeds.py": "cbedc9e1f98c82609292563033bdb038d852ea98baf4da30c26495d99489a8f9",
+    "execute_assessment.py": "1eb2e53b77f8b95af2a732b1bc71bbdeabae53d8be10eaec8b8e2b345e8d8ef7",
+    "train_evaluate_clm.py": "24ef9bcd8ec9a022610e3b41c1eebcd0d31a181d7ceb5327047af859255951c4"
+  },
+  "original_npy_sha256": {
+    "train": "fff4ca67e96afd21cd9171368856a4ec6ecf59fafd9737f566be9fe1c1993815",
+    "development": "0aa018d6cc0d8d5e34ace8f2d1e23480f93ef4439be2a304a03e3ad3e4ed69a1",
+    "qualification": "c61c07ebe603ab614a42be4948dd4e34076331df64c7bd4261d4980386b75f85",
+    "assessment": "c9140caaeba59f91ae68a4cd6769aa3b0efde22d5e2e79202ec2c07367679a5b",
+    "actions": "ddad714fb9bcb2e7caa5e52ac89647afb66196927a12846ee86893f91643fcc5"
+  }
+}
