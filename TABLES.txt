@@ -1,0 +1,13 @@
+Evidence sharing in networks of decision agents
+Supplementary numerical tables
+
+01. Exact observations. One row per constructed world; YES and NO are resolved outcomes, UNKNOWN is an abstention. The two columns use the same observations and 856-byte internal payload. All resolved outcomes agree with the exact reference in this panel.
+02. Fixed semantic readouts. One row per held-out world. Each column reports a readout's outcome on the same horizontal, geometric, 40-fact condition. Correctness is relative to reference connectivity. A correct decision can still depend on a mistaken report.
+03. Fixed-readout sensitivity. Counts of correct, wrong and unresolved answers at each budget and pairing. A budget is the maximum number of facts selected per packet; serialized_bytes counts the protocol payload per world.
+04. Training repeats. Each row is a pair of fits on the same training recipe and 512 assessment worlds. Both and neither are joint correctness counts. Variation over these seeds does not add assessment worlds.
+05. Paired contrasts. Differences and interval endpoints are in percentage points. Positive differences favor the first named condition. The interval column identifies the resampling design. The exploratory crossed interval includes variation across worlds and training seeds.
+06–07. Larger cached replay. Table 06 reports completed graph and input combinations. Counts in a row refer to 24 paired source blocks. These blocks reuse earlier predictions across task sizes. Table 07 also includes infeasible budget conditions. Bytes refer to the scale protocol; final facts count the final Thinker’s input. Replays made no new model calls.
+08–09. Games. Each board margin averages two seat-swapped games. A positive value favors the method in the first column. Board indices follow the assessment order within each condition. Differences and intervals in Table 09 are expressed in fish, the game's score unit.
+10. Local visual competence. Interpret counts within the task and unit in each row. The separate spatial-relation test did not qualify the model for that role.
+
+The artefacts contain numerical decisions and aggregate counts. Source texts and photographs are not required to read these tables.

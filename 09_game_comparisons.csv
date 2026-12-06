@@ -1,0 +1,8 @@
+﻿comparison,boards,mean_difference_fish,lower95_fish,upper95_fish,unit
+numeric_minus_zero_vs_greedy,64,5.21875,4.4296875,6.015625,board mean of two side-swapped games
+rollout_minus_zero_vs_greedy,64,9.453125,8.578125,10.3203125,board mean of two side-swapped games
+numeric_minus_random_vs_greedy,64,11.1953125,10.1953125,12.21875,board mean of two side-swapped games
+rollout_minus_random_vs_greedy,64,15.4296875,14.2890625,16.578125,board mean of two side-swapped games
+numeric_minus_rollout_vs_greedy,64,-4.234375,-5.2421875,-3.21875,board mean of two side-swapped games
+numeric_minus_zero_vs_random,64,11.171875,10.2578125,12.046875,board mean of two side-swapped games
+rollout_minus_zero_vs_random,64,11.40625,10.15625,12.6640625,board mean of two side-swapped games

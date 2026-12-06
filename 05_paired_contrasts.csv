@@ -1,0 +1,13 @@
+﻿panel,comparison,n,paired_unit,difference_pp,lower95_pp,upper95_pp,interval
+exact observations,horizontal minus diagonal,384,world,35.15625,30.208333333333332,40.10416666666667,paired stratified
+fixed semantic readouts,CLM minus original linear,512,world,0.390625,-3.3203125,4.1015625,paired
+repeated training,CLM minus original linear,10,paired seed on same 512 worlds,0.05859375,-0.42968750000000006,0.48828125,"paired seeds, 512 worlds fixed"
+repeated training,CLM minus original linear,10,paired seed on same 512 worlds,0.05859375,-3.65234375,3.7304687500000004,exploratory crossed seeds and worlds
+"semantic composition, oracle",horizontal minus diagonal,64,world,26.5625,14.0625,39.0625,paired stratified
+"semantic composition, jev",horizontal minus diagonal,64,world,20.3125,9.375,31.25,paired stratified
+"drawings, ovis",horizontal minus diagonal,96,world,31.25,21.875,40.625,paired stratified
+"drawings, oracle",horizontal minus diagonal,96,world,31.25,21.875,40.625,paired stratified
+"drawings, pixel_detector",horizontal minus diagonal,96,world,31.25,21.875,40.625,paired stratified
+"natural images, ovis",horizontal minus diagonal,64,world,34.375,23.4375,46.875,paired stratified
+"natural images, oracle",horizontal minus diagonal,64,world,32.8125,21.875,45.3125,paired stratified
+"natural images, pixel_detector",horizontal minus diagonal,64,world,15.625,6.25,25.0,paired stratified

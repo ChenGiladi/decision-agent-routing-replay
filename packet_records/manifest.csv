@@ -1,0 +1,11 @@
+file,records,coverage
+packet_records/exact_pairings.jsonl.gz,13824,"384 exact worlds, three pairings, six budgets and two priorities"
+packet_records/rte_pairings.jsonl.gz,1152,"16 RTE worlds, Jev and oracle packet decisions"
+packet_records/semantic_pairings.jsonl.gz,73728,"512 fresh semantic worlds, four readouts, all 144 routing conditions"
+packet_records/star_and_resource_controls.jsonl.gz,18816,Controlled star and fixed-budget pairing outcomes on the exact panel
+packet_records/balanced_assignments.jsonl.gz,27648,All 24 permutations of four regions for the original three pairings
+packet_records/complementary_selection.jsonl.gz,9216,Shared and complementary selection on the densest shape
+packet_records/family_exact.jsonl.gz,110592,Six shapes with 24 assignments and two priorities on the exact panel
+packet_records/family_semantic.jsonl.gz,36864,Six shapes with 24 assignments and two priorities on the semantic panel
+packet_records/family_drawings.jsonl.gz,55296,Six shapes with 24 assignments and two priorities on the drawings panel
+packet_records/family_photographs.jsonl.gz,36864,Six shapes with 24 assignments and two priorities on the photographs panel

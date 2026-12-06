@@ -1,0 +1,130 @@
+{
+  "dataset": {
+    "name": "nyu-mll/glue",
+    "configuration": "mnli",
+    "revision": "a3f3ab759b9d7018046ce361f115ef38276d2e1e",
+    "split_sizes": {
+      "train": 8192,
+      "development": 512,
+      "qualification": 512,
+      "assessment": 57344
+    }
+  },
+  "encoder": {
+    "name": "Qwen/Qwen3-8B",
+    "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+    "settings": {
+      "quantization": "NF4 with double quantization",
+      "compute_dtype": "float16",
+      "attention": "sdpa",
+      "pooling": "last non-padding token, float32 L2 normalization",
+      "add_special_tokens": false,
+      "batch_size": 1,
+      "tf32": false,
+      "cpu_threads": 4,
+      "maximum_allocation_seconds": 10800,
+      "minimum_free_gpu_gib": 6,
+      "new_model_downloads": 0,
+      "api_calls": 0
+    }
+  },
+  "seed_recipe": {
+    "epochs": 20,
+    "batch_size": 256,
+    "learning_rate": 0.0005,
+    "weight_decay": 0.0,
+    "gradient_clip_norm": 1.0,
+    "scheduler": "OneCycleLR",
+    "scheduler_pct_start": 0.1,
+    "scheduler_div_factor": 25.0,
+    "scheduler_final_div_factor": 10000.0,
+    "checkpoint_selection": "minimum development cross entropy among epoch 0 and epochs 1-20; earlier epoch on exact tie"
+  },
+  "training_seeds": [
+    310071,
+    310072,
+    310073,
+    310074,
+    310075,
+    310076,
+    310077,
+    310078,
+    310079,
+    310080
+  ],
+  "seed_model_initialization": {
+    "clm": "Same published pretrained heads; only minibatch permutation varies. No dropout in the published architecture.",
+    "linear": "PyTorch default Linear initialization and minibatch permutation vary."
+  },
+  "qualification": {
+    "accuracy_each_order": 0.85,
+    "class_recall_each_order": 0.8,
+    "order_agreement": 0.95
+  },
+  "candidates": {
+    "supported": "The passage entails the claim.",
+    "unsupported": "The passage contradicts the claim or does not provide enough evidence for it."
+  },
+  "state_template": "Passage: {passage}\nClaim: {claim}\n\n{instruction}",
+  "instruction": "Does the passage support the claim? Decide whether the claim follows from the passage. Use the passage as evidence, not whether the claim happens to be true in the world. Unsupported includes contradiction and insufficient evidence.",
+  "clm_initial_heads": {
+    "repository": "Contrastive-LM/CLM-v0.1-8B",
+    "revision": "e939398d4556fcd9400c76fa8c5a513202f42b0a",
+    "sha256": "b2b4a8c9c2d39263eff78a351eb909a342ce9b3bf21a3f07c1d1bf15f1c4eda5"
+  },
+  "original_environment": {
+    "torch": "2.6.0+cu124",
+    "numpy": "2.5.3",
+    "transformers": "4.57.1",
+    "python": "3.12.3"
+  },
+  "primary_scale_config": {
+    "primary": {
+      "grid_size": 32,
+      "workers": 512,
+      "assignment": "morton",
+      "budget_multiplier": 2,
+      "model": "logistic",
+      "contrast": [
+        "balanced_binary",
+        "modules8"
+      ],
+      "outcome": "paired correct-world difference, first minus second"
+    },
+    "priority_seed": 307610705,
+    "source_allocation_seed": 307610702,
+    "world_seed_base": 307610701,
+    "wire": {
+      "header_bytes": 4,
+      "fact_bytes": 5,
+      "header": "little endian uint16 sender and uint16 fact count",
+      "fact": "little endian uint16 edge ID, uint8 open value, uint16 originating Worker"
+    },
+    "open_probability": 0.6
+  },
+  "frozen_evidence_sha256": {
+    "seed_world_outcomes": "ebd13b8ae14f9e14b3fb64d03ddfcda3a81c1c81f3e62a05402c6c71f8f538fa",
+    "bootstrap_configuration": "27365def6184df63e01e00e9d396ddb1af0726489c7fd63e8eb21e7c39b5b1a8",
+    "seed_analysis": "6c5e616165c8c40c9490770c553655dc297a5b87a3d62c45ee5d113359444eb3",
+    "scale_frozen_protocol": "915e8ea6dd0885487605e587b86ffe35c944d5d872664fe178bd4d62686a3c83",
+    "scale_worlds": "3958437196b3038132e872e9c6c4bcea6a859fecea0287fe460c2f1293eca56a",
+    "scale_analysis": "fcca7a96026f0586601c9718def9b1450a0f3784e8a2b7994e93ce90978b9ffd",
+    "cached_logistic_predictions": "aa8171eeeb4e65327ec8a569aec56f886308b72be2645e9d3387d8d9850db8e5"
+  },
+  "fixed_scale_logistic": {
+    "method": "development-selected L2 logistic regression",
+    "selected_C": 100,
+    "candidate_C": [
+      0.01,
+      0.1,
+      1.0,
+      10.0,
+      100.0
+    ],
+    "selected_weight_archive_sha256": "1b233c04ab0a62065f622be8b7c360ebec9922ea41b52e4cbac3204c8af41ecc"
+  },
+  "independent_replay_environment": {
+    "python": "3.13.14",
+    "numpy": "2.2.6"
+  }
+}

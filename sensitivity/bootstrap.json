@@ -1,0 +1,14 @@
+{
+  "exact": {
+    "bootstrap_seed": 106610,
+    "bootstrap_replicates": 20000
+  },
+  "drawings": {
+    "bootstrap_seed": 107710,
+    "bootstrap_replicates": 20000
+  },
+  "photographs": {
+    "bootstrap_seed": 107790,
+    "bootstrap_replicates": 20000
+  }
+}

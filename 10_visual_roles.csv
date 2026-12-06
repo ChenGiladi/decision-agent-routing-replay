@@ -1,0 +1,4 @@
+﻿task,correct,observations,unit
+drawing classification,10752,10752,image
+natural image binary classification,7135,7168,image
+spatial relation,105,192,presentation; 96 independent pairs
